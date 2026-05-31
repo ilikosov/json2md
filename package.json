@@ -1,0 +1,38 @@
+{
+  "name": "@ilikosov/json2md",
+  "version": "1.0.0",
+  "description": "Bidirectional JSON ↔ Markdown serialization driven by JSON Schema. Supports GFM tables, checklists, meta fields, and nested document sections.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": {
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "markdown",
+    "json",
+    "serialization",
+    "schema",
+    "kanban",
+    "task-manager",
+    "gfm"
+  ],
+  "author": "ilikosov",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ilikosov/json2md.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
